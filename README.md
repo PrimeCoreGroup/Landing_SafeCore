@@ -18,7 +18,7 @@ El sitio es una landing page **frontend puro**: no requiere backend, base de dat
 
 ## Funcionalidades
 
-- **Selector de idioma ES | EN** en la barra de navegación (y en el menú móvil), con diccionario completo en `js/i18n.js`. Recuerda el idioma elegido entre visitas.
+- **Internacionalización (i18n) EN | ES**: el idioma por defecto es inglés (`en-US`) y el alternativo es español latinoamericano (`es-419`). El selector está en la barra de navegación y en el menú móvil, y recuerda el idioma elegido entre visitas. El diccionario completo está en `js/i18n.js` y traduce textos (`data-i18n`) y atributos (`data-i18n-alt`, `data-i18n-aria-label`, `data-i18n-placeholder`, `data-i18n-content` para meta tags).
 - **Modo claro / oscuro** (🌙 / ☀️) mediante variables CSS, también persistente entre visitas.
 - **Planes por segmento**: sección `#planes` con selector Hogares (B2C) / Empresas (B2B), 6 planes (Evacúa, Evacúa Plus, Evacúa Total, Edificio, Constructor, Enterprise). Precios referenciales en soles. Se editan en las tarjetas `<article class="plan-card">` de `index.html` y sus textos en `js/i18n.js` (claves `plans.*`).
 - **Cartera de clientes en carrusel continuo**: sección `#clientes` con 15 clientes ficticios (nombre, cargo, empresa, comentario y fotografía), en loop infinito sin cortes, con pausa automática al pasar el mouse o tocar la pantalla.
