@@ -211,7 +211,7 @@ function initContactForm() {
 
   const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
-  const currentLang = () => document.documentElement.getAttribute('lang') === 'en' ? 'en' : 'es';
+  const currentLang = () => (typeof safecoreGetCurrentLang === 'function' ? safecoreGetCurrentLang() : 'en');
   const t = (key) => (typeof safecoreGetDictValue === 'function' && safecoreGetDictValue(key, currentLang())) || '';
 
   const setError = (input, errorId, message) => {
