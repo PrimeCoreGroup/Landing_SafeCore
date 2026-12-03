@@ -8,6 +8,32 @@ const SAFECORE_TRANSLATIONS = {
   es: {
     "meta.title": "SafeCore | Protección Autónoma ante Sismos e Incendios",
     "a11y.skip": "Saltar al contenido principal",
+    "meta.description": "SafeCore es una solución IoT de protección autónoma que detecta emergencias, ejecuta protocolos de seguridad y monitorea infraestructuras en tiempo real.",
+    "meta.keywords": "SafeCore, PrimeCore Group, IoT, seguridad, sismos, incendios, Edge Computing, Perú, prevención de desastres, edificios inteligentes",
+    "meta.ogDescription": "Detecta. Actúa. Protege. Sistema autónomo de alerta sísmica, evacuación inteligente y prevención de incendios para complejos residenciales y comerciales.",
+    "meta.twitterDescription": "Sistema autónomo de alerta sísmica, evacuación inteligente y prevención de incendios.",
+    "a11y.logoHome": "SafeCore, inicio",
+    "a11y.mainNav": "Navegación principal",
+    "a11y.langToggle": "Cambiar idioma (español / inglés)",
+    "a11y.themeToggle": "Cambiar tema claro / oscuro",
+    "a11y.openMenu": "Abrir menú de navegación",
+    "a11y.segment": "Segmento",
+    "a11y.siteLinks": "Enlaces del sitio",
+    "form.emailPh": "correo@ejemplo.com",
+    "img.glassBuilding": "Edificio moderno de vidrio supervisado por sensores inteligentes",
+    "img.solarHome": "Hogar inteligente con paneles solares y electrodomésticos conectados",
+    "img.skyline": "Vista de rascacielos representando infraestructura urbana densamente construida",
+    "img.newsQuakes": "Sismos en Perú, composición La República / Andina",
+    "img.newsChupaca": "Sismo de magnitud 5.1 en Chupaca, Junín, composición La República / Andina",
+    "img.newsFire": "Escena tras el incendio en La Victoria, con presencia policial. Fotografía: Andina",
+    "img.newsFirefighters": "Bomberos atendieron más de 55 mil emergencias en 2025, fotografía: Difusión / Perú21",
+    "img.monitoringSystem": "Sistema tecnológico de monitoreo representando la arquitectura de SafeCore",
+    "img.buildingControl": "Edificio con control de iluminación, HVAC, monitoreo de video y control remoto móvil",
+    "img.buildingPanel": "Panel de monitoreo de un edificio: detección de gas, temperatura, humo, humedad y sensores comunales",
+    "img.homePanel": "Hogar inteligente con panel central de control: cámara, Wi-Fi, iluminación, energía y agua",
+    "img.apartments": "Complejo de departamentos residenciales moderno",
+    "img.homeApp": "Control de hogar inteligente desde una aplicación móvil",
+    "img.clientPhoto": "Fotografía de cliente de demostración",
 
     "nav.home": "Inicio",
     "nav.whatis": "¿Qué es?",
@@ -409,6 +435,16 @@ const SAFECORE_TRANSLATIONS = {
     "footer.nav": "Navegación",
     "footer.social": "Redes",
     "footer.legal": "Legal",
+    "nav.videos": "Videos",
+    "videos.title": "Conoce SafeCore en video",
+    "videos.subtitle": "Mira cómo funciona SafeCore y conoce al equipo que lo desarrolla.",
+    "videos.product.title": "About the Product",
+    "videos.product.desc": "Nuestra propuesta de valor y un recorrido por la Landing Page y las aplicaciones: cómo SafeCore detecta riesgos, responde de forma autónoma y te permite monitorear tu inmueble.",
+    "videos.product.frameTitle": "Video About-the-Product de SafeCore",
+    "videos.team.title": "About the Team",
+    "videos.team.desc": "Los siete integrantes de PrimeCore Group cuentan qué construyeron, en qué productos trabajaron y qué competencias desarrollaron al crear SafeCore.",
+    "videos.team.frameTitle": "Video About-the-Team de SafeCore",
+    "videos.watch": "Ver en YouTube",
     "footer.terms": "Términos y condiciones",
     "footer.privacy": "Política de privacidad",
     "footer.rights": "Todos los derechos reservados."
@@ -417,6 +453,32 @@ const SAFECORE_TRANSLATIONS = {
   en: {
     "meta.title": "SafeCore | Autonomous Protection Against Earthquakes and Fires",
     "a11y.skip": "Skip to main content",
+    "meta.description": "SafeCore is an autonomous IoT protection solution that detects emergencies, runs safety protocols and monitors buildings in real time.",
+    "meta.keywords": "SafeCore, PrimeCore Group, IoT, safety, earthquakes, fires, Edge Computing, Peru, disaster prevention, smart buildings",
+    "meta.ogDescription": "Detect. Act. Protect. Autonomous earthquake alert, smart evacuation and fire prevention system for residential and commercial buildings.",
+    "meta.twitterDescription": "Autonomous earthquake alert, smart evacuation and fire prevention system.",
+    "a11y.logoHome": "SafeCore, home",
+    "a11y.mainNav": "Main navigation",
+    "a11y.langToggle": "Switch language (English / Spanish)",
+    "a11y.themeToggle": "Toggle light / dark theme",
+    "a11y.openMenu": "Open navigation menu",
+    "a11y.segment": "Segment",
+    "a11y.siteLinks": "Site links",
+    "form.emailPh": "you@example.com",
+    "img.glassBuilding": "Modern glass building monitored by smart sensors",
+    "img.solarHome": "Smart home with solar panels and connected appliances",
+    "img.skyline": "Skyscraper view representing densely built urban infrastructure",
+    "img.newsQuakes": "Earthquakes in Peru, image by La República / Andina",
+    "img.newsChupaca": "Magnitude 5.1 earthquake in Chupaca, Junín, image by La República / Andina",
+    "img.newsFire": "Scene after the fire in La Victoria, with police on site. Photo: Andina",
+    "img.newsFirefighters": "Firefighters handled more than 55,000 emergencies in 2025. Photo: Difusión / Perú21",
+    "img.monitoringSystem": "Monitoring technology representing the SafeCore architecture",
+    "img.buildingControl": "Building with lighting control, HVAC, video monitoring and mobile remote control",
+    "img.buildingPanel": "Building monitoring panel: gas, temperature, smoke, humidity and common-area sensors",
+    "img.homePanel": "Smart home with a central control panel: camera, Wi-Fi, lighting, power and water",
+    "img.apartments": "Modern residential apartment complex",
+    "img.homeApp": "Smart home control from a mobile application",
+    "img.clientPhoto": "Demo client photo",
 
     "nav.home": "Home",
     "nav.whatis": "What is it?",
@@ -818,6 +880,16 @@ const SAFECORE_TRANSLATIONS = {
     "footer.nav": "Navigation",
     "footer.social": "Social",
     "footer.legal": "Legal",
+    "nav.videos": "Videos",
+    "videos.title": "SafeCore on video",
+    "videos.subtitle": "See how SafeCore works and meet the team behind it.",
+    "videos.product.title": "About the Product",
+    "videos.product.desc": "Our value proposition and a tour of the Landing Page and the applications: how SafeCore detects risks, responds on its own and lets you monitor your property.",
+    "videos.product.frameTitle": "SafeCore About-the-Product video",
+    "videos.team.title": "About the Team",
+    "videos.team.desc": "The seven members of PrimeCore Group share what they built, the products they worked on and the skills they developed while creating SafeCore.",
+    "videos.team.frameTitle": "SafeCore About-the-Team video",
+    "videos.watch": "Watch on YouTube",
     "footer.terms": "Terms and conditions",
     "footer.privacy": "Privacy policy",
     "footer.rights": "All rights reserved."
@@ -827,8 +899,24 @@ const SAFECORE_TRANSLATIONS = {
 /* ---------------------------------------------------------
    Motor de aplicación de idioma
 --------------------------------------------------------- */
+/* Idioma por defecto: inglés (en-US). Alternativa: español latinoamericano (es-419). */
+const SAFECORE_DEFAULT_LANG = 'en';
+const SAFECORE_LOCALES = {
+  en: { htmlLang: 'en-US', ogLocale: 'en_US' },
+  es: { htmlLang: 'es-419', ogLocale: 'es_419' }
+};
+
+/* Atributos traducibles: data-i18n-<atributo>="clave" */
+const SAFECORE_I18N_ATTRIBUTES = ['placeholder', 'alt', 'aria-label', 'content', 'title'];
+
+function safecoreNormalizeLang(lang) {
+  return SAFECORE_LOCALES[lang] ? lang : SAFECORE_DEFAULT_LANG;
+}
+
 function safecoreApplyLanguage(lang) {
-  const dict = SAFECORE_TRANSLATIONS[lang] || SAFECORE_TRANSLATIONS.es;
+  lang = safecoreNormalizeLang(lang);
+  const dict = SAFECORE_TRANSLATIONS[lang];
+  const locale = SAFECORE_LOCALES[lang];
 
   document.querySelectorAll('[data-i18n]').forEach((el) => {
     const key = el.getAttribute('data-i18n');
@@ -837,14 +925,24 @@ function safecoreApplyLanguage(lang) {
     }
   });
 
-  document.querySelectorAll('[data-i18n-placeholder]').forEach((el) => {
-    const key = el.getAttribute('data-i18n-placeholder');
-    if (dict[key] !== undefined) {
-      el.setAttribute('placeholder', dict[key]);
-    }
+  SAFECORE_I18N_ATTRIBUTES.forEach((attr) => {
+    document.querySelectorAll(`[data-i18n-${attr}]`).forEach((el) => {
+      const key = el.getAttribute(`data-i18n-${attr}`);
+      if (dict[key] !== undefined) {
+        el.setAttribute(attr, dict[key]);
+      }
+    });
   });
 
-  document.documentElement.setAttribute('lang', lang);
+  document.documentElement.setAttribute('lang', locale.htmlLang);
+
+  const ogLocale = document.querySelector('meta[property="og:locale"]');
+  const ogAlternate = document.querySelector('meta[property="og:locale:alternate"]');
+  if (ogLocale) ogLocale.setAttribute('content', locale.ogLocale);
+  if (ogAlternate) {
+    const other = lang === 'en' ? 'es' : 'en';
+    ogAlternate.setAttribute('content', SAFECORE_LOCALES[other].ogLocale);
+  }
 
   document.querySelectorAll('.lang-toggle__option').forEach((btn) => {
     btn.classList.toggle('is-active', btn.getAttribute('data-lang-option') === lang);
@@ -853,15 +951,21 @@ function safecoreApplyLanguage(lang) {
   try { localStorage.setItem('safecore-lang', lang); } catch (e) {}
 }
 
+/* Devuelve 'en' o 'es' según el idioma aplicado en <html lang>. */
+function safecoreGetCurrentLang() {
+  const htmlLang = (document.documentElement.getAttribute('lang') || '').toLowerCase();
+  return htmlLang.startsWith('es') ? 'es' : 'en';
+}
+
 function safecoreGetDictValue(key, lang) {
-  const dict = SAFECORE_TRANSLATIONS[lang] || SAFECORE_TRANSLATIONS.es;
+  const dict = SAFECORE_TRANSLATIONS[safecoreNormalizeLang(lang)];
   return dict[key];
 }
 
 function safecoreInitI18n() {
-  let currentLang = 'es';
+  let currentLang = SAFECORE_DEFAULT_LANG;
   try {
-    currentLang = localStorage.getItem('safecore-lang') === 'en' ? 'en' : 'es';
+    currentLang = safecoreNormalizeLang(localStorage.getItem('safecore-lang'));
   } catch (e) {}
 
   safecoreApplyLanguage(currentLang);
@@ -871,9 +975,7 @@ function safecoreInitI18n() {
   toggles.forEach((toggle) => {
     if (!toggle) return;
     toggle.addEventListener('click', () => {
-      const activeOption = document.querySelector('.lang-toggle__option.is-active');
-      const active = activeOption ? activeOption.getAttribute('data-lang-option') : 'es';
-      const next = active === 'es' ? 'en' : 'es';
+      const next = safecoreGetCurrentLang() === 'en' ? 'es' : 'en';
       safecoreApplyLanguage(next);
     });
   });
