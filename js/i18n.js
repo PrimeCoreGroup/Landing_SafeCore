@@ -435,6 +435,16 @@ const SAFECORE_TRANSLATIONS = {
     "footer.nav": "Navegación",
     "footer.social": "Redes",
     "footer.legal": "Legal",
+    "nav.videos": "Videos",
+    "videos.title": "Conoce SafeCore en video",
+    "videos.subtitle": "Mira cómo funciona SafeCore y conoce al equipo que lo desarrolla.",
+    "videos.product.title": "About the Product",
+    "videos.product.desc": "Nuestra propuesta de valor y un recorrido por la Landing Page y las aplicaciones: cómo SafeCore detecta riesgos, responde de forma autónoma y te permite monitorear tu inmueble.",
+    "videos.product.frameTitle": "Video About-the-Product de SafeCore",
+    "videos.team.title": "About the Team",
+    "videos.team.desc": "Los siete integrantes de PrimeCore Group cuentan qué construyeron, en qué productos trabajaron y qué competencias desarrollaron al crear SafeCore.",
+    "videos.team.frameTitle": "Video About-the-Team de SafeCore",
+    "videos.watch": "Ver en YouTube",
     "footer.terms": "Términos y condiciones",
     "footer.privacy": "Política de privacidad",
     "footer.rights": "Todos los derechos reservados."
@@ -870,6 +880,16 @@ const SAFECORE_TRANSLATIONS = {
     "footer.nav": "Navigation",
     "footer.social": "Social",
     "footer.legal": "Legal",
+    "nav.videos": "Videos",
+    "videos.title": "SafeCore on video",
+    "videos.subtitle": "See how SafeCore works and meet the team behind it.",
+    "videos.product.title": "About the Product",
+    "videos.product.desc": "Our value proposition and a tour of the Landing Page and the applications: how SafeCore detects risks, responds on its own and lets you monitor your property.",
+    "videos.product.frameTitle": "SafeCore About-the-Product video",
+    "videos.team.title": "About the Team",
+    "videos.team.desc": "The seven members of PrimeCore Group share what they built, the products they worked on and the skills they developed while creating SafeCore.",
+    "videos.team.frameTitle": "SafeCore About-the-Team video",
+    "videos.watch": "Watch on YouTube",
     "footer.terms": "Terms and conditions",
     "footer.privacy": "Privacy policy",
     "footer.rights": "All rights reserved."
@@ -887,7 +907,7 @@ const SAFECORE_LOCALES = {
 };
 
 /* Atributos traducibles: data-i18n-<atributo>="clave" */
-const SAFECORE_I18N_ATTRIBUTES = ['placeholder', 'alt', 'aria-label', 'content'];
+const SAFECORE_I18N_ATTRIBUTES = ['placeholder', 'alt', 'aria-label', 'content', 'title'];
 
 function safecoreNormalizeLang(lang) {
   return SAFECORE_LOCALES[lang] ? lang : SAFECORE_DEFAULT_LANG;

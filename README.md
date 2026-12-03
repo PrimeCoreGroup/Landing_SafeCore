@@ -24,6 +24,7 @@ El sitio es una landing page **frontend puro**: no requiere backend, base de dat
 - **Cartera de clientes en carrusel continuo**: sección `#clientes` con 15 clientes ficticios (nombre, cargo, empresa, comentario y fotografía), en loop infinito sin cortes, con pausa automática al pasar el mouse o tocar la pantalla.
 - **Noticias con imágenes reales**: la sección "El riesgo está presente" usa la portada real (`og:image`) de cada artículo citado (La República, Infobae, Perú21), no fotos de stock genéricas.
 - **Composiciones smart home / smart building** en "¿Qué es SafeCore?", Tecnología, Beneficios y Segmento Hogares, con imágenes propias en formato WebP (`assets/images/smart/`).
+- **Videos del proyecto**: sección `#videos` con los videos About-the-Product (https://youtu.be/u2KvY8Nze1c) y About-the-Team (https://youtu.be/oeviDBGHwY0) incrustados desde YouTube (`youtube-nocookie.com`), con textos en inglés y español.
 - Animaciones al hacer scroll, formulario de contacto con validación, y diseño totalmente responsive.
 
 ---
@@ -91,7 +92,8 @@ Landing_SafeCore/
 | 10 | `#para-quien` | Segmentos: Inmobiliarias y Hogares |
 | 11 | `#planes` | Planes por segmento (Hogares B2C / Empresas B2B) |
 | 12 | `#clientes` | Cartera de clientes + testimonios (carrusel demo) |
-| 13 | `#contacto` | CTA final / formulario de contacto |
+| 13 | `#videos` | Videos About-the-Product y About-the-Team (YouTube incrustado) |
+| 14 | `#contacto` | CTA final / formulario de contacto |
 
 ---
 
